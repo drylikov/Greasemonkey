@@ -1,14 +1,3 @@
-// ==UserScript==
-// @name        Cook'd and Bomb'd Ignore Topics
-// @description Ignore topics and forums, and other forum page enhancements
-// @namespace   https://github.com/insin/greasemonkey/
-// @version     6
-// @match       https://www.cookdandbombd.co.uk/forums/index.php/board*
-// @match       https://www.cookdandbombd.co.uk/forums/index.php?action=unread*
-// @grant       GM.registerMenuCommand
-// @require     https://greasemonkey.github.io/gm4-polyfill/gm4-polyfill.js
-// ==/UserScript==
-
 const IGNORED_TOPICS_STORAGE = 'cab_ignoredTopics'
 const IGNORED_FORUMS_STORAGE = 'cab_ignoredForums'
 
