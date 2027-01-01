@@ -73,7 +73,7 @@ function homePage() {
   }
 
   function hideClickedArticles() {
-    for (link of document.querySelectorAll('p.title > a')) {
+    for (let link of document.querySelectorAll('p.title > a')) {
       if (clickedArticles.includes(link.pathname)) {
         let nodeToHide = link.closest('article.summary')
         if (nodeToHide && nodeToHide.style.display !== 'none') {
@@ -94,7 +94,7 @@ function homePage() {
 
   function markAllAsRead(e) {
     e.preventDefault()
-		for (link of document.querySelectorAll('p.title > a')) {
+		for (let link of document.querySelectorAll('p.title > a')) {
       if (!clickedArticles.includes(link.pathname)) {
         clickedArticles.unshift(link.pathname)
       }
