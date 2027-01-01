@@ -81,9 +81,9 @@ async function waitForPlayer() {
   player = await getElement('ytd-watch-flexy')
   log('got player', {player})
   scrollIfTheaterMode()
-  new MutationObserver(scrollIfTheaterMode).observe(player, {
+  new MutationObserver(handleNavigation).observe(progressBar, {
     attributes: true,
-    attributesFilter: ['theater'],
+    attributeFilter: ['hidden'],
   })
 }
 
