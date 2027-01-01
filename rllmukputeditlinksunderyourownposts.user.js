@@ -1,12 +1,3 @@
-// ==UserScript==
-// @name        Rllmuk Put Edit Link Under Your Own Posts
-// @description Replace the Quote link under your own posts with an Edit link
-// @namespace   https://github.com/insin/greasemonkey/
-// @version     5
-// @match       https://rllmukforum.com/index.php?/topic/*
-// @match       https://www.rllmukforum.com/index.php?/topic/*
-// ==/UserScript==
-
 void (function TopicPage() {
   let $loggedInUserLink = document.querySelector('#elUserNav a.ipsUserPhoto')
   if (!$loggedInUserLink) {
