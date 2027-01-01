@@ -1,27 +1,3 @@
-// ==UserScript==
-// @name        Vault Save Password Configurations
-// @description Adds saving of password configurations per service to getvau.lt
-// @namespace   https://github.com/insin/greasemonkey/
-// @match       https://getvau.lt/
-// @version     1
-// ==/UserScript==
-
-/** @typedef {'required' | 'allowed' | 'forbidden'} CharacterConfig */
-
-/**
- * @typedef {{
- *   service: string
- *   vlength: string
- *   repeat: string
- *   lower: CharacterConfig
- *   upper: CharacterConfig
- *   number: CharacterConfig
- *   dash: CharacterConfig
- *   space: CharacterConfig
- *   symbol: CharacterConfig
- * }} Config
- */
-
 function setText(selector, value) {
   let $input = document.querySelector(selector)
   $input.value = value
