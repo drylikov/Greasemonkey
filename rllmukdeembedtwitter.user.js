@@ -1,13 +1,3 @@
-// ==UserScript==
-// @name        Rllmuk De-embed Twitter
-// @description Replaces embedded Twitter posts with a link
-// @namespace   https://github.com/insin/greasemonkey/
-// @version     2
-// @grant       none
-// @match       https://www.rllmukforum.com/index.php?/topic/*
-// @match       https://rllmukforum.com/index.php?/topic/*
-// ==/UserScript==
-
 let $style = document.createElement('style')
 $style.appendChild(
   document.createTextNode(`
