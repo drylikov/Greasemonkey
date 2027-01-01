@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [drylikov]
+  pull_request:
+    branches: [drylikov]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check userscript syntax
+        run: |
+          for file in *.user.js; do
+            echo "Checking $file"
+            node --check "$file"
+          done
+
+      - name: Validate jsconfig.json
+        run: node -e "JSON.parse(require('fs').readFileSync('jsconfig.json', 'utf8'))"
