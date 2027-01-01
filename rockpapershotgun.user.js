@@ -1,13 +1,3 @@
-// ==UserScript==
-// @name        RPS Hide Read Posts
-// @description Hides posts on the RPS homepage when they're clicked & adds a "Mark all as read" button
-// @version     5
-// @namespace   https://github.com/insin/greasemonkey
-// @grant       none
-// @match       https://www.rockpapershotgun.com/
-// ==/UserScript==
-
-// @ts-ignore
 let debug = false
 
 /**
